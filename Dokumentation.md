@@ -27,7 +27,7 @@ Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.
 ## Programmierung und Implementierung
 
 ### Liste statt Array 
-Als Speichermethode der Daten aus der Csv-Datei haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listen Länge durch eine unterschiedlich große Csv-Datei (Neu.Csv/baueme_kurz10.csv/...) praktischer.
+Als Speichermethode der Daten aus der Csv-Datei haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listenlänge durch eine unterschiedlich große Csv-Datei (Neu.Csv/baueme_kurz10.csv/... siehe oben) praktischer.
 
 ### Warum haben wir Quicksort gewählt?
 Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil (und es schont die Frustration des Entwicklers). Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
@@ -52,6 +52,8 @@ Liste -Test und Überprüfungshilfen:
 - weitere bereits gelöschte Ausgeben für die Fehlerfindung in der Sortierung
 
 ## Projektprobleme
+
+
 - aufagebstellung
 - sortierung
 - listen
