@@ -25,13 +25,14 @@ Koordinatenberechnung
 Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der [Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
 
 ## Programmierung und Implementierung
-programmcode kommentare
+### Kommentare
+Um die Programmcode verständlicher zu machen wurde so  gut wie mölgich Kommentare geschrieben, welche bei der Projektbetrachtung helfen sollten.
 
 ### Liste statt Array 
 Als Speichermethode der Daten aus der Csv-Datei haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listenlänge durch eine unterschiedlich große Csv-Datei (Neu.Csv/baueme_kurz10.csv/... siehe oben) praktischer.
 
-
 ### Rechnen
+Für das Rechen mit Koordinaten wurde der Einfachheit halber die Erdkrümmung nicht beachtet und die Zahlen als `double` ausgewertet. Um den Mittelpunkt der 50 ältesten Bäume zu bestimmen wurde das arthimetrische Mittel des nördlichste #####
 
 ### Warum haben wir Quicksort gewählt?
 Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil (und es schont die Frustration des Entwicklers). Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
@@ -41,7 +42,6 @@ Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen
 ### Plotten mit GMAP und Visual Studio mit Forms
 
 ## Testen
-
 ### Mehrere CSV-Dateien 
 Im Laufe des Projektes wurden mehrere CSV-Datein erstellt (Anzahl der Bäume: 1,10,100,500, alle [ca.50000]) um die Übersichtliche Terminalausgabe zu realisieren, bei Fehler den fehler behafteten Baum schneller zu finden oder zum Beispiel das Sortieren und die Eingabewerte auch manuell zu prüfen.
 
@@ -65,7 +65,7 @@ Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität de
 Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
 
 - map code bezahlen
-- gegenseitige hilfe
+-....
 
 ### Positives
-Obwohl beim zusammenarbeiten auf Maintainer- und Developerbestimmung verzichtet wurde, wurde die geschafften Aufgaben und er aktuelle Stand anderen Teampartenr per Issue-Kommentar, online-Meeting oder Chatnachricht mitgeteilt. 
+Obwohl beim zusammenarbeiten auf Maintainer- und Developerbestimmung verzichtet wurde, wurde die geschafften Aufgaben und er aktuelle Stand anderen Teampartenr meist per online-Meeting, Chatnachricht oder Issue-Kommentar mitgeteilt und sich gegenseitig geholefn. 
