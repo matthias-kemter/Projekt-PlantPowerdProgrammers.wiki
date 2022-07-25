@@ -8,7 +8,17 @@ sollten ältesten Bäumen herausgesucht (nach Pflanzdatum geordnet) sowie die An
 ## Aufteilung der Aufgaben
 Die Aufgaben wurden ausformuliert und wie folgt aufgeteilt:
 
+- Sortierung und Tabellarische Auflistung aller Baumgattungen/-arten (lat. Name)
+- Sortierung nach Pflanzdatum
+- Zählung der Gattungen/ Arten
 
+- Darstellung der Gattungen auf je einer Karte
+- Darstellung der Pflanzdaten in einem Diagramm (Anzahl/Jahr)
+- Darstellung der 50 ältesten Bäume auf einer Karte
+
+- Bereich der ältesten 50 Bäume ermitteln (Mittelpunkt/ Umkreis)
+
+Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der[Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
 
 ## Programmierung und Implementierung
 
