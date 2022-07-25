@@ -53,11 +53,11 @@ Liste -Test und Überprüfungshilfen:
 
 ## Projektprobleme und Projektarbeitauswertung
 
-### Probleme
+### Allgemeine Probleme
 Die Problem, das wir erst 2 Wochen nach eigentlichen Projektbeginn gestarten haben, hat sich trotz, dass wir die Aufgaben und das Projekt neu besprechen mussten schnell geklärt.
 
+### Aufagenprobleme in Verbindung mit c#
 Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität der Aufgaben aufgefallen. So könnte das darstellen auf Karte und Diagramm nicht realisiert werden. Dafür haben fehlerhafte Bäume in der CSV-Datei dem entsprechend mehr Zeit eingenommen. Auch wird Mittelpunktwert und Abstandswert für den Umkreis ausgegeben. Der Fehler blieb ungeklärt.
-
 Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
 
 ### Probleme beim Einlesen 
