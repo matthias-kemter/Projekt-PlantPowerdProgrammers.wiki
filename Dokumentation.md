@@ -64,8 +64,14 @@ Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität de
 
 Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
 
-- map code bezahlen
--....
+## Sortierte Liste als CSV-Datei
+
+Bei der Erstellung der CSV-Datei habe ich es nicht geschafft, die einzelnen Baumeinträge zu formatieren bzw. Voneinander zu trennen. 
+Mit der File.WriteAllLines Methode ist es mir zwar möglich, die einzelnen Einträge nach und nach in die CSV zu schreiben, allerdings finde ich keine Möglichkeit zwischen den einzelnen individuellen Bäumen (mit den jeweiligen Properties X_Koordinate,…)  einen Stopp zu setzen um eine Leerzeile einzufügen. 
+Somit ist man nichtmehr durch das Terminal beschränkt, sondern hat (wenn auch mit einigem Aufwand beim lesen der erstellten CSV-Datei) die Möglichkeit alle Bäume von alt bis neu anzeigen zu lassen.
+
+## Map und Diagramm Plot
+Um außerhalb des Terminals einen Plot erzeugen zu können benötigt man in Visual Studio die Windows Forms. Mithilfe der GMap-Bibliothek ist es möglich, die Latituden Position und Longituden Position eines Baumes in einer Karte mit einem Pin zu markieren. Allerdings fehlte die Zeit, die Projektstruktur von Visual Studio Code auf Visual Studio zu übertragen und somit von einer Terminal - Anwendung auf eine Windows Forms Anwendung zu wechseln.
 
 ### Positives
 Obwohl beim zusammenarbeiten auf Maintainer- und Developerbestimmung verzichtet wurde, wurde die geschafften Aufgaben und er aktuelle Stand anderen Teampartenr meist per online-Meeting, Chatnachricht oder Issue-Kommentar mitgeteilt und sich gegenseitig geholefn. 
