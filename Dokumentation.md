@@ -1,6 +1,9 @@
 # Dokumentation Projekt PlantPowerdProgrammers
 
 ## Idee/Motivation des Projektes
+Nach dem Finden einer interessanten [Govdata Datei](https://www.govdata.de/web/guest/suchen/-/details/baeume) über geschütze Bäume in Chemnitz, war es das Ziel diese Auszuwerten.
+Es sollte die Anzahl und Häufigkeit der verschiedenen Baumarten/-gattungen ermittelt und graphisch auf einer Karte dargestellt werden. Zudem 
+sollten ältesten Bäumen gesucht
 
 ## Aufteilung der Aufgaben
 
@@ -19,3 +22,4 @@ Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen b
 - aufagebstellung
 -sortierung
 -listen
+-team erst nach 1,5 wochen entstanden
