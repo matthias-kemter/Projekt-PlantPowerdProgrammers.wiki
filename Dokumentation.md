@@ -39,10 +39,17 @@ Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen
 ## Testen
 
 ### Mehrere CSV-Dateien 
-Im Laufe des Projektes wurden mehrer CSV-Datein erstellt (Anzahl d. Bäume: 1,10,100,500, alle [ca.50000]) wurden und eine Übersichtliche Terminalausgabe zu realisieren
-Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen beim Testen ist ein manuelles testen durch eigene Testmethoden. Durch Trial and Error wurden viele Features implementiert (einlesen Csv/korrekte Ausgabe der override ToString()). Für das Sortieren in aufsteigender Reihenfolge und die Berechnung des Abstandes in der Umkreis Klasse wurden Testmethoden implementiert, die durch eine hinreichende Prüfung des Soll und Ist Standes eine Aussage ermöglichen, über das Ergebnis des Tests.
+Im Laufe des Projektes wurden mehrere CSV-Datein erstellt (Anzahl der Bäume: 1,10,100,500, alle [ca.50000]) um die Übersichtliche Terminalausgabe zu realisieren, bei Fehler den fehler behafteten Baum schneller zu finden oder zum Beispiel das Sortieren und die Eingabewerte auch manuell zu prüfen.
 
 ### Testmethoden
+Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen beim Testen ist ein manuelles testen durch eigene Testmethoden wie  `tests.CheckIfAscending(BaumListe)` (richtige Reihenfolge) oder `System.Console.WriteLine("### {0} ###",bc); //Ausgabenummer`(Anzahl der Ausgegeben Elemente). Durch Trial and Error wurden viele Features implementiert (einlesen Csv/korrekte Ausgabe der `override ToString()`). Für das Sortieren in aufsteigender Reihenfolge und die Berechnung des Abstandes in der Umkreis Klasse wurden Testmethoden wie` public void CheckAbstand ()` implementiert, die durch eine hinreichende Prüfung des Soll und Ist Standes eine Aussage ermöglichen, über das Ergebnis des Tests.
+Liste-Testmethoden:
+- `CheckIfAscending(BaumListe)` zur Kontrolle der Reihenfolge
+- `public void CheckAbstand ()` zur Kontrolle der Abstands-Methode
+Liste -Test und Überprüfungshilfen:
+- `int bc` zur Kontrolle der Anzahl der ausgegeben Elemente
+- `IndexOutOfRangeException` zur Fehlerausgabe bei nicht passenden Wert
+- weitere bereits gelöschte Ausgeben für die Fehlerfindung in der Sortierung
 
 ## Projektprobleme
 - aufagebstellung
