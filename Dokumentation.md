@@ -2,20 +2,24 @@
 
 ## Idee/Motivation des Projektes
 Nach dem Finden einer interessanten [Govdata Datei](https://www.govdata.de/web/guest/suchen/-/details/baeume) über geschütze Bäume in Chemnitz, war es das Ziel diese Auszuwerten.
-Es sollte die Anzahl und Häufigkeit der verschiedenen Baumarten/-gattungen ermittelt und graphisch auf einer Karte dargestellt werden. Zudem 
-sollten ältesten Bäumen herausgesucht (nach Pflanzdatum geordnet) sowie die Anzahl der Bäume pro Jahr in einem Diagramm dargestellt werden. Außerdem war der Bereich mit den ältesten 50 Bäumen gesucht (Historischer Baumstadtkern von Chemnitz). Dazu war der Mittelpunkt des Kreisen sowie ein Radius bzw. der Abstand zum am weitesten enferntesten alten Baum gesucht. Auch dieser Bereich sollte auf eienr Karte abgebildet werden.
+Es sollte die Anzahl und Häufigkeit der verschiedenen Baumarten/-gattungen ermittelt und graphisch auf einer Karte dargestellt werden. 
+Zudem sollten ältesten Bäumen herausgesucht (nach Pflanzdatum geordnet) sowie die Anzahl der Bäume pro Jahr in einem Diagramm dargestellt werden. 
+Außerdem war der Bereich mit den ältesten 50 Bäumen gesucht (Historischer Baumstadtkern von Chemnitz). Dazu war der Mittelpunkt des Kreisen sowie ein Radius bzw. der Abstand zum am weitesten enferntesten alten Baum gesucht. Auch dieser Bereich sollte auf eienr Karte abgebildet werden.
 
 ## Aufteilung der Aufgaben
 Die Aufgaben wurden ausformuliert und wie folgt aufgeteilt:
 
+Sortierung und Zählung:
 - Sortierung und Tabellarische Auflistung aller Baumgattungen/-arten (lat. Name)
 - Sortierung nach Pflanzdatum
 - Zählung der Gattungen/ Arten
 
+Darstellung auf Karte und Diagramm
 - Darstellung der Gattungen auf je einer Karte
 - Darstellung der Pflanzdaten in einem Diagramm (Anzahl/Jahr)
 - Darstellung der 50 ältesten Bäume auf einer Karte
 
+Koordinatenberechnung
 - Bereich der ältesten 50 Bäume ermitteln (Mittelpunkt/ Umkreis)
 
 Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der[Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
@@ -23,7 +27,13 @@ Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.
 ## Programmierung und Implementierung
 
 ## Liste oder Array - Sortieren
+
 ## Warum haben wir Quicksort gewählt
+Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil und es schont die Frustration des Entwicklers. Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
+
+✓ Einfach zu implementieren
+
+
 ## Probleme beim Einlesen (Baumart wurde extra mit Komma getrennt -> Aufteilen auf Latein und Deutsch; Pflanzdatum manchmal nicht vorhanden -> Default Wert 9999)
 ## Plotten mit GMAP und Visual Studio mit Forms
 ## Mehrere CSV - Dateien die im Laufe des Projektes erstellt wurden und eine Übersichtliche Terminalausgabe zu realisieren
@@ -37,3 +47,5 @@ Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen b
 - listen
 - team erst nach 1,5 wochen entstanden
 - map code bezahlen
+- gegenseitige hilfe
+- mitarbeit miteinander
