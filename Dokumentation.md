@@ -32,7 +32,7 @@ Um die Programmcode verständlicher zu machen wurde so  gut wie mölgich Komment
 Als Speichermethode der Daten aus der `CSV-Datei` haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listenlänge durch eine unterschiedlich große `CSV-Datei` `(Neu.Csv/baueme_kurz10.csv/... siehe oben)` praktischer.
 
 ### Rechnen
-Für das Rechen mit Koordinaten wurde der Einfachheit halber die Erdkrümmung nicht beachtet und die Zahlen als `double` ausgewertet. Um den Mittelpunkt der 50 ältesten Bäume zu bestimmen wurde das arthimetrische Mittel des nördlichste #####
+Für das Rechen mit Koordinaten wurde der Einfachheit halber die Erdkrümmung nicht beachtet und die Zahlen als `double` ausgewertet. Um den Mittelpunkt der 50 ältesten Bäume zu bestimmen wurde das arthimetrische Mittel der `Y_Koordinate` des nördlichsten und südlichsten Baums (`midns`) und das arthimetrische Mittel der `X_Koordinate` mit dem westlichsetn und südlichsten Baum (`midwe`) bestimmt . So konnten die Mittlere X und Y-Koordinate bestimmt werden, die den Mittelpunkt angeben. Der Abstand des Umkreises des Bereiches der ältesten Bäume wurde zu jeden alten Baum berechnet mit `wurzel((b1−a1)^2+(b2−a2)^2)` (Satz des Pythagoras) und mit den bereits existierenden Abständen verglichen. Der größte Abstand  ist der `abstand` zum Mittelpunkt in des Radius alle alten Bäume sind.
 
 ### Warum haben wir Quicksort gewählt?
 Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil (und es schont die Frustration des Entwicklers). Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
@@ -64,13 +64,15 @@ Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität de
 
 Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
 
-## Sortierte Liste als CSV-Datei
+### Sortierte Liste als CSV-Datei
 
 Bei der Erstellung der `CSV-Datei` habe ich es nicht geschafft, die einzelnen Baumeinträge zu formatieren bzw. Voneinander zu trennen. 
 Mit der File.WriteAllLines Methode ist es mir zwar möglich, die einzelnen Einträge nach und nach in die `CSV-Datei` zu schreiben, allerdings finde ich keine Möglichkeit zwischen den einzelnen individuellen Bäumen (mit den jeweiligen Properties `X_Koordinate,…`)  einen Stopp zu setzen um eine Leerzeile einzufügen. 
 Somit ist man nichtmehr durch das Terminal beschränkt, sondern hat (wenn auch mit einigem Aufwand beim lesen der erstellten `CSV-Datei`) die Möglichkeit alle Bäume von alt bis neu anzeigen zu lassen.
 
-## Map und Diagramm Plot
+---zu wenig bäume
+
+### Map und Diagramm Plot
 Um außerhalb des Terminals einen Plot erzeugen zu können benötigt man in Visual Studio die Windows Forms. Mithilfe der `GMap-Bibliothek` ist es möglich, die `Latituden Position` und `Longituden Position` eines Baumes in einer Karte mit einem Pin zu markieren. Allerdings fehlte die Zeit, die Projektstruktur von Visual Studio Code auf Visual Studio zu übertragen und somit von einer `Terminal-Anwendung` auf eine `Windows-Forms-Anwendung` zu wechseln.
 
 ### Positives
