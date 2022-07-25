@@ -37,8 +37,11 @@ Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen
 
 ## Testen
 
-### Mehrere CSV - Dateien die im Laufe des Projektes erstellt wurden und eine Übersichtliche Terminalausgabe zu realisieren
+### Mehrere CSV-Dateien 
+Im Laufe des Projektes wurden mehrer CSV-Datein erstellt (Anzahl d. Bäume: 1,10,100,500, alle [ca.50000]) wurden und eine Übersichtliche Terminalausgabe zu realisieren
 Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen beim Testen ist ein manuelles testen durch eigene Testmethoden. Durch Trial and Error wurden viele Features implementiert (einlesen Csv/korrekte Ausgabe der override ToString()). Für das Sortieren in aufsteigender Reihenfolge und die Berechnung des Abstandes in der Umkreis Klasse wurden Testmethoden implementiert, die durch eine hinreichende Prüfung des Soll und Ist Standes eine Aussage ermöglichen, über das Ergebnis des Tests.
+
+### Testmethoden
 
 ## Projektprobleme
 - aufagebstellung
