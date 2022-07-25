@@ -26,7 +26,7 @@ Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.
 
 ## Programmierung und Implementierung
 ### Kommentare und UML-Diagrammm
-Um die Programmcode verständlicher zu machen wurde so  gut wie mölgich Kommentare geschrieben, welche bei der Projektbetrachtung helfen sollten. Unser [UML-Diagramm]https://user-images.githubusercontent.com/104350702/180890429-38541623-a49c-4154-9327-7eef94313c64.png) zeigt die angedachten Klassen und Vererbungen.
+Um die Programmcode verständlicher zu machen wurde so  gut wie mölgich Kommentare geschrieben, welche bei der Projektbetrachtung helfen sollten. Unser [UML-Diagramm](https://user-images.githubusercontent.com/104350702/180891482-49b9f253-7e7c-4cbb-9f1c-ea0a8cc65cce.png) zeigt die angedachten Klassen und Vererbungen.
 
 ### Liste statt Array 
 Als Speichermethode der Daten aus der `CSV-Datei` haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listenlänge durch eine unterschiedlich große `CSV-Datei` `(Neu.Csv/baueme_kurz10.csv/... siehe oben)` praktischer.
