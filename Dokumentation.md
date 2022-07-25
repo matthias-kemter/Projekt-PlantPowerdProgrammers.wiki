@@ -25,8 +25,8 @@ Koordinatenberechnung
 Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der [Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
 
 ## Programmierung und Implementierung
-### Kommentare
-Um die Programmcode verständlicher zu machen wurde so  gut wie mölgich Kommentare geschrieben, welche bei der Projektbetrachtung helfen sollten.
+### Kommentare und UML-Diagrammm
+Um die Programmcode verständlicher zu machen wurde so  gut wie mölgich Kommentare geschrieben, welche bei der Projektbetrachtung helfen sollten. Unser [UML-Diagramm]https://user-images.githubusercontent.com/104350702/180890429-38541623-a49c-4154-9327-7eef94313c64.png) zeigt die angedachten Klassen und Vererbungen.
 
 ### Liste statt Array 
 Als Speichermethode der Daten aus der `CSV-Datei` haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listenlänge durch eine unterschiedlich große `CSV-Datei` `(Neu.Csv/baueme_kurz10.csv/... siehe oben)` praktischer.
@@ -39,7 +39,7 @@ Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen
 
 ## Testen
 ### Mehrere CSV-Dateien 
-Im Laufe des Projektes wurden mehrere CSV-Datein erstellt (Anzahl der Bäume: 1,10,100,500, alle [ca.50000]) um die Übersichtliche Terminalausgabe zu realisieren, bei Fehler den fehler behafteten Baum schneller zu finden oder zum Beispiel das Sortieren und die Eingabewerte auch manuell zu prüfen.
+Im Laufe des Projektes wurden mehrere CSV-Datein erstellt (Anzahl der Bäume: 1,10,100,500, alle [ca.50000]) um die Übersichtliche Terminalausgabe zu realisieren, bei Fehlern den fehlerbehafteten Baum schneller zu finden oder zum Beispiel das Sortieren und die Eingabewerte auch manuell zu prüfen.
 
 ### Testmethoden
 Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen beim Testen ist ein manuelles testen durch eigene Testmethoden wie  `tests.CheckIfAscending(BaumListe)` (richtige Reihenfolge) oder `System.Console.WriteLine("### {0} ###",bc); //Ausgabenummer`(Anzahl der Ausgegeben Elemente). Durch Trial and Error wurden viele Features implementiert (einlesen Csv/korrekte Ausgabe der `override ToString()`). Für das Sortieren in aufsteigender Reihenfolge und die Berechnung des Abstandes in der Umkreis Klasse wurden Testmethoden wie` public void CheckAbstand ()` implementiert, die durch eine hinreichende Prüfung des Soll und Ist Standes eine Aussage ermöglichen, über das Ergebnis des Tests.
@@ -76,3 +76,6 @@ Um außerhalb des Terminals einen Plot erzeugen zu können benötigt man in Visu
 ### Positives
 Obwohl bei der Projektplanung auf Maintainer- und Developerrollen verzichtet wurde konnte die Arbeit gerecht und effektiv aufgeteilt werden. Eine offene und direkte Kommunikation und Abstimmung durch Issues, Chatnachrichten bzw. Anrufen und Treffen haben ein zielstrebiges Arbeiten ermöglicht.
 Eine Reevaluation von Features war durch eine dynamische und flexible Arbeitsweise stets möglich.
+
+----------------------------
+_Fun-Fact:_
