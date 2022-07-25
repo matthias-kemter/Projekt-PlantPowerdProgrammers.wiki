@@ -43,10 +43,12 @@ Im Laufe des Projektes wurden mehrere CSV-Dateien erstellt (Anzahl der Bäume: 1
 
 ### Testmethoden
 Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen beim Testen ist ein manuelles testen durch eigene Testmethoden wie  `tests.CheckIfAscending(BaumListe)` (richtige Reihenfolge) oder `System.Console.WriteLine("### {0} ###",bc); //Ausgabenummer`(Anzahl der Ausgegeben Elemente). Durch Trial and Error wurden viele Features implementiert (einlesen Csv/korrekte Ausgabe der `override ToString()`). Für das Sortieren in aufsteigender Reihenfolge und die Berechnung des Abstandes in der Umkreis Klasse wurden Testmethoden wie` public void CheckAbstand ()` implementiert, die durch eine hinreichende Prüfung des Soll und Ist Standes eine Aussage ermöglichen, über das Ergebnis des Tests.
-Liste-Testmethoden:
+
+Testmethoden:
 - `CheckIfAscending(BaumListe)` zur Kontrolle der Reihenfolge
 - `public void CheckAbstand ()` zur Kontrolle der Abstands-Methode
-Liste -Test und Überprüfungshilfen:
+
+Test- und Überprüfungshilfen:
 - `int bc` zur Kontrolle der Anzahl der ausgegeben Elemente
 - `IndexOutOfRangeException` zur Fehlerausgabe bei nicht passenden Wert
 - weitere bereits gelöschte Ausgeben für die Fehlerfindung in der Sortierung
