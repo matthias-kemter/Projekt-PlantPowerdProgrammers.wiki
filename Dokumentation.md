@@ -74,4 +74,5 @@ Außerdem werden nicht alle Bäume in der CSV-Datei ausgegeben. Woran das liegt 
 Um außerhalb des Terminals einen Plot erzeugen zu können benötigt man in Visual Studio die Windows Forms. Mithilfe der `GMap-Bibliothek` ist es möglich, die `Latituden Position` und `Longituden Position` eines Baumes in einer Karte mit einem Pin zu markieren. Allerdings fehlte die Zeit, die Projektstruktur von Visual Studio Code auf Visual Studio zu übertragen und somit von einer `Terminal-Anwendung` auf eine `Windows-Forms-Anwendung` zu wechseln.
 
 ### Positives
-Obwohl beim zusammenarbeiten auf Maintainer- und Developerbestimmung verzichtet wurde, wurde die geschafften Aufgaben und er aktuelle Stand anderen Teampartenr meist per online-Meeting, Chatnachricht oder Issue-Kommentar mitgeteilt und sich gegenseitig geholefn. 
+Obwohl bei der Projektplanung auf Maintainer- und Developerrollen verzichtet wurde konnte die Arbeit gerecht und effektiv aufgeteilt werden. Eine offene und direkte Kommunikation und Abstimmung durch Issues, Chatnachrichten bzw. Anrufen und Treffen haben ein zielstrebiges Arbeiten ermöglicht.
+Eine Reevaluation von Features war durch eine dynamische und flexible Arbeitsweise stets möglich.
