@@ -26,10 +26,11 @@ Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.
 
 ## Programmierung und Implementierung
 
-### Liste oder Array - Sortieren
+### Liste statt Array 
+- Sortieren
 
-### Warum haben wir Quicksort gewählt
-Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil und es schont die Frustration des Entwicklers. Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
+### Warum haben wir Quicksort gewählt?
+Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil (und es schont die Frustration des Entwicklers). Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
 
 ### Probleme beim Einlesen (Baumart wurde extra mit Komma getrennt -> Aufteilen auf Latein und Deutsch; Pflanzdatum manchmal nicht vorhanden -> Default Wert 9999)
 
