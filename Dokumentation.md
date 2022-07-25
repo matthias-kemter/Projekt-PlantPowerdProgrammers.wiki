@@ -14,7 +14,7 @@ Sortierung und Zählung:
 - Sortierung nach Pflanzdatum
 - Zählung der Gattungen/ Arten
 
-Darstellung auf Karte und Diagramm
+Darstellung auf Karte und Diagramm:
 - Darstellung der Gattungen auf je einer Karte
 - Darstellung der Pflanzdaten in einem Diagramm (Anzahl/Jahr)
 - Darstellung der 50 ältesten Bäume auf einer Karte
