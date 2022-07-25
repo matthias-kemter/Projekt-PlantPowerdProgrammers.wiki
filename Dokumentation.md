@@ -35,7 +35,7 @@ Als Speichermethode der Daten aus der `CSV-Datei` haben wir uns für eine Liste 
 Für das Rechen mit Koordinaten wurde der Einfachheit halber die Erdkrümmung nicht beachtet und die Zahlen als `double` ausgewertet. Um den Mittelpunkt der 50 ältesten Bäume zu bestimmen wurde das arithmetische Mittel der `Y_Koordinate` des nördlichsten und südlichsten Baums (`midns`) und das arithmetische Mittel der `X_Koordinate` mit dem westlichsten und südlichsten Baum (`midwe`) bestimmt . So konnten die Mittlere X und Y-Koordinate bestimmt werden, die den Mittelpunkt angeben. Der Abstand des Umkreises des Bereiches der ältesten Bäume wurde zu jeden alten Baum berechnet mit `Sqrt((b1−a1)^2+(b2−a2)^2)` (Satz des Pythagoras) und mit den bereits existierenden Abständen verglichen. Der größte Abstand  ist der `abstand` zum Mittelpunkt in des Radius alle alten Bäume sind.
 
 ### Warum haben wir Quicksort gewählt?
-Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizienz bei großen Datensetzen gewählt. Beim Testen und häufigen Ausführen ist einen kurze Laufzeit von Vorteil (und es schont die Frustration des Entwicklers ;)). Zudem ist die Quicksort-Methode einfach zu implementieren und man findet vielseitige Codebeispiele im Internet.
+Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizienz bei großen Datensetzen gewählt. Beim Testen und häufigen Ausführen ist einen kurze Laufzeit von Vorteil und es schont die Frustration des Entwicklers ;). Zudem ist die Quicksort-Methode einfach zu implementieren und man findet vielseitige Codebeispiele im Internet.
 
 ## Testen
 ### Mehrere CSV-Dateien 
