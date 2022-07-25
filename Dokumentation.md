@@ -37,10 +37,6 @@ Für das Rechen mit Koordinaten wurde der Einfachheit halber die Erdkrümmung ni
 ### Warum haben wir Quicksort gewählt?
 Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil (und es schont die Frustration des Entwicklers). Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
 
-### Probleme beim Einlesen (Baumart wurde extra mit Komma getrennt -> Aufteilen auf Latein und Deutsch; Pflanzdatum manchmal nicht vorhanden -> Default Wert 9999)
-
-### Plotten mit GMAP und Visual Studio mit Forms
-
 ## Testen
 ### Mehrere CSV-Dateien 
 Im Laufe des Projektes wurden mehrere CSV-Datein erstellt (Anzahl der Bäume: 1,10,100,500, alle [ca.50000]) um die Übersichtliche Terminalausgabe zu realisieren, bei Fehler den fehler behafteten Baum schneller zu finden oder zum Beispiel das Sortieren und die Eingabewerte auch manuell zu prüfen.
@@ -63,6 +59,9 @@ Die Problem, das wir erst 2 Wochen nach eigentlichen Projektbeginn gestarten hab
 Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität der Aufgaben aufgefallen. So könnte das darstellen auf Karte und Diagramm nicht realisiert werden. Dafür haben fehlerhafte Bäume in der CSV-Datei dem entsprechend mehr Zeit eingenommen. Auch wird Mittelpunktwert und Abstandswert für den Umkreis ausgegeben. Der Fehler blieb ungeklärt.
 
 Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
+
+### Probleme beim Einlesen 
+(Baumart wurde extra mit Komma getrennt -> Aufteilen auf Latein und Deutsch; Pflanzdatum manchmal nicht vorhanden -> Default Wert 9999)
 
 ### Sortierte Liste als CSV-Datei
 
