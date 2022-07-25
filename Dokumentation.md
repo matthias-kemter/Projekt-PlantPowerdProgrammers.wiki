@@ -25,9 +25,13 @@ Koordinatenberechnung
 Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der [Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
 
 ## Programmierung und Implementierung
+programmcode kommentare
 
 ### Liste statt Array 
 Als Speichermethode der Daten aus der Csv-Datei haben wir uns für eine Liste entschieden. Auch wenn das Sortieren mit einem Array leichter wäre, ist das Einlesen der einzelnen Zeilen und das dynamische Verändern der Listenlänge durch eine unterschiedlich große Csv-Datei (Neu.Csv/baueme_kurz10.csv/... siehe oben) praktischer.
+
+
+### Rechnen
 
 ### Warum haben wir Quicksort gewählt?
 Die Quicksort-Methode wurde wegen der Geschwindigkeit und Effizients bei großen Datensetzen gewählt. Beim testen und häufigen ausführen ist einen schnelle Ausführung vom Vorteil (und es schont die Frustration des Entwicklers). Zudem ist die Quicksort-Methode einfach zu implementieren und stehen viele hilfreiche Tipps im Internet zu finden.
@@ -51,13 +55,17 @@ Liste -Test und Überprüfungshilfen:
 - `IndexOutOfRangeException` zur Fehlerausgabe bei nicht passenden Wert
 - weitere bereits gelöschte Ausgeben für die Fehlerfindung in der Sortierung
 
-## Projektprobleme
+## Projektprobleme und Projektarbeitauswertung
 
+### Probleme
+Die Problem, das wir erst 2 Wochen nach eigentlichen Projektbeginn gestarten haben, hat sich trotz, dass wir die Aufgaben und das Projekt neu besprechen mussten schnell geklärt.
 
-- aufagebstellung
-- sortierung
-- listen
-- team erst nach 1,5 wochen entstanden
+Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität der Aufgaben aufgefallen. So könnte das darstellen auf Karte und Diagramm nicht realisiert werden. Dafür haben fehlerhafte Bäume in der CSV-Datei dem entsprechend mehr Zeit eingenommen. Auch wird Mittelpunktwert und Abstandswert für den Umkreis ausgegeben. Der Fehler blieb ungeklärt.
+
+Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
+
 - map code bezahlen
 - gegenseitige hilfe
-- mitarbeit miteinander
+
+### Positives
+Obwohl beim zusammenarbeiten auf Maintainer- und Developerbestimmung verzichtet wurde, wurde die geschafften Aufgaben und er aktuelle Stand anderen Teampartenr per Issue-Kommentar, online-Meeting oder Chatnachricht mitgeteilt. 
