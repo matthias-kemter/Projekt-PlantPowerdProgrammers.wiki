@@ -78,4 +78,4 @@ Obwohl bei der Projektplanung auf Maintainer- und Developerrollen verzichtet wur
 Eine Reevaluation von Features war durch eine dynamische und flexible Arbeitsweise stets möglich.
 
 ----------------------------
-_Fun-Fact:_
+_Fun-Fact: Der älteste geschütze Baum in Chemnitz befindet sich auf Nordufer des Schlossteiches._
