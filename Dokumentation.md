@@ -22,7 +22,7 @@ Darstellung auf Karte und Diagramm
 Koordinatenberechnung
 - Bereich der ältesten 50 Bäume ermitteln (Mittelpunkt/ Umkreis)
 
-Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der[Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
+Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der [Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
 
 ## Programmierung und Implementierung
 
