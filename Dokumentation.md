@@ -3,9 +3,12 @@
 ## Idee/Motivation des Projektes
 Nach dem Finden einer interessanten [Govdata Datei](https://www.govdata.de/web/guest/suchen/-/details/baeume) über geschütze Bäume in Chemnitz, war es das Ziel diese Auszuwerten.
 Es sollte die Anzahl und Häufigkeit der verschiedenen Baumarten/-gattungen ermittelt und graphisch auf einer Karte dargestellt werden. Zudem 
-sollten ältesten Bäumen gesucht
+sollten ältesten Bäumen herausgesucht (nach Pflanzdatum geordnet) sowie die Anzahl der Bäume pro Jahr in einem Diagramm dargestellt werden. Außerdem war der Bereich mit den ältesten 50 Bäumen gesucht (Historischer Baumstadtkern von Chemnitz). Dazu war der Mittelpunkt des Kreisen sowie ein Radius bzw. der Abstand zum am weitesten enferntesten alten Baum gesucht. Auch dieser Bereich sollte auf eienr Karte abgebildet werden.
 
 ## Aufteilung der Aufgaben
+Die Aufgaben wurden ausformuliert und wie folgt aufgeteilt:
+
+
 
 ## Programmierung und Implementierung
 
@@ -23,3 +26,4 @@ Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen b
 -sortierung
 -listen
 -team erst nach 1,5 wochen entstanden
+-map code bezahlen
