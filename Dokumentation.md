@@ -56,9 +56,9 @@ Liste -Test und Überprüfungshilfen:
 ### Allgemeine Probleme
 Die Problem, das wir erst 2 Wochen nach eigentlichen Projektbeginn gestarten haben, hat sich trotz, dass wir die Aufgaben und das Projekt neu besprechen mussten schnell geklärt.
 
-### Aufagenprobleme in Verbindung mit c#
-Beim bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität der Aufgaben aufgefallen. So könnte das darstellen auf Karte und Diagramm nicht realisiert werden. Dafür haben fehlerhafte Bäume in der CSV-Datei dem entsprechend mehr Zeit eingenommen. Auch wird Mittelpunktwert und Abstandswert für den Umkreis ausgegeben. Der Fehler blieb ungeklärt.
-Probleme bei der Sortierung ergaben sich aus bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
+### Aufgabenprobleme in Verbindung mit c#
+Beim Bearbeiten der Aufgabenstellung ist die uns die eigentliche Komplexität der Aufgaben aufgefallen. So könnte das darstellen auf Karte und Diagramm aus unten aufgeführten Gründen nicht realisiert werden. Dafür haben fehlerhafte Bäume in der CSV-Datei dem entsprechend mehr Zeit eingenommen. Auch wird Mittelpunktwert und Abstandswert für den Umkreis mit Null ausgegeben, was ein ungeklärter Fehler blieb.
+Probleme bei der Sortierung ergaben sich auch bei der Einbettung der Liste zum Beispiel bei vergessen von `static` oder der Übernahme der Liste von `Baeume` zu `Sortieren`.
 
 ### Probleme beim Einlesen 
 Bei dem Einlesen der Dateien aus der `CSV-Datei` sind wir auf einige Hürden gestoßen. Zum einen wird die `Baumart` mit dem lateinischen und deutschen Namen angegeben, diese sind durch ein Komma getrennt, was dazu führt, dass man zwei getrennte Einträge erhält. Des weiteren ist die `Baumnummer` nicht immer eine ganze Zahl, sondern wird manchmal mit einem Buchstaben ergänzt. Bei manchen Bäumen ist das `Pflanzdatum` unbekannt bzw. nicht vorhanden, deshalb haben wir uns für einen default Wert von 9999 entschieden.
