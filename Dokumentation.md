@@ -23,7 +23,7 @@ Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen b
 
 ## Problem
 - aufagebstellung
--sortierung
--listen
--team erst nach 1,5 wochen entstanden
--map code bezahlen
+- sortierung
+- listen
+- team erst nach 1,5 wochen entstanden
+- map code bezahlen
