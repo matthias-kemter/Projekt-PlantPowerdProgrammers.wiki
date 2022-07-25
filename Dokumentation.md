@@ -14,3 +14,8 @@
 
 ## Testen
 Viele Tests sind im Laufe der Projekterstellung implizit erfolgt. Das Vorgehen beim Testen ist ein manuelles testen durch eigene Testmethoden. Durch Trial and Error wurden viele Features implementiert (einlesen Csv/korrekte Ausgabe der override ToString()). Für das Sortieren in aufsteigender Reihenfolge und die Berechnung des Abstandes in der Umkreis Klasse wurden Testmethoden implementiert, die durch eine hinreichende Prüfung des Soll und Ist Standes eine Aussage ermöglichen, über das Ergebnis des Tests.
+
+## Problem
+- aufagebstellung
+-sortierung
+-listen
