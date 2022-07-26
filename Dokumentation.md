@@ -26,6 +26,8 @@ Nutzerschnittstelle
 - Auswahlmöglichkeit 1, 2 oder 3 für Ausgabe der Unsortierten Baumliste, Sortierten Baumliste oder Ausgabe der Sortierten CSV-Datei `SortiertNachPflanzdatum.csv` nach Pflanzdatum.
 
 Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der [Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
+## Nutzerschnittstelle
+Die Nutzerschnittstelle war nicht im Erstentwurf enhälten. Trotzdem halten wir eine bedienbare Oberfläche für sinnvoll, bei welcher man zwischen den verschieden Ausgaben entscheiden kann. Bei folgenden Eingabewerten werden folgende Ausgaben ausgeführt: "1" für die unsortierte Baumliste, "2" für die sortierte Baumliste nach Pflanzdatum (aufsteigend) und "3" für die Ausgabe der sortierten Baumliste in der `SortiertNachPflanzdatum.csv`. So soll die unnötige Ausgabe von Listen vermieden werden. Zur Überprüfung des Codes werden die Test trotzdem weiterhin durchgeführt.
 
 ## Programmierung und Implementierung
 ### Kommentare und UML-Diagramm
