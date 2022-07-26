@@ -22,6 +22,9 @@ Darstellung auf Karte und Diagramm:
 Koordinatenberechnung
 - Bereich der ältesten 50 Bäume ermitteln (Mittelpunkt/ Umkreis)
 
+Nutzerschnittstelle
+- Auswahlmöglichkeit 1, 2 oder 3 für Ausgabe der Unsortierten Baumliste, Sortierten Baumliste oder Ausgabe der Sortierten CSV-Datei `SortiertNachPflanzdatum.csv` nach Pflanzdatum.
+
 Zur Übersichtlichkeit wurden die Aufgaben in der [Readme-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/#readme) anders dargestellt und in der [Notizen-Datei](https://github.com/matthias-kemter/Projekt-PlantPowerdProgrammers/blob/main/Notizen.JPG) auf die Mitarbeiter sinnvoll aufgeteilt. Auf die Aufteilung von Maintainer und Developer wurde aufgrund der Aufgaben und Kenntnisbereiche der einzelnen Mitarbieter nicht sehr geachtet.
 
 ## Programmierung und Implementierung
